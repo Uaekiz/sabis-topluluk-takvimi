@@ -1,0 +1,12 @@
+# Gizli anahtarlar
+.env
+
+# Bağımlılıklar
+node_modules/
+
+# Yerel veritabanı ve yedekleri
+sabis_events.sqlite
+sabis_events.sqlite.bak
+
+# Günlük dosyaları
+npm-debug.log*
